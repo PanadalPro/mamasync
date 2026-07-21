@@ -1,0 +1,81 @@
+{
+  "@@locale": "en",
+  "language": "Language",
+  "english": "English",
+  "spanish": "Spanish",
+  "deviceName": "Device name",
+  "deviceNameHint": "e.g. MacBook Pro",
+  "protectFile": "Protect file...",
+  "stopProtectingFile": "Stop protecting file...",
+  "openVersionReadOnly": "Open version (read-only)...",
+  "recoverVersion": "Recover version...",
+  "configureBackups": "Configure backups...",
+  "openDocuments": "Open documents",
+  "noProtectedDocumentOpen": "No protected document is open",
+  "stopWatchingTooltip": "Stop watching this document",
+  "stopWatchingTitle": "Stop watching \"{documentName}\"?",
+  "@stopWatchingTitle": {
+    "placeholders": {"documentName": {"type": "String"}}
+  },
+  "stopWatchingMessage": "MamaSync will stop tracking changes to this document. If it is still open somewhere and gets saved again after this, that change won't be protected.",
+  "close": "Close",
+  "selectFileToProtect": "Select a file to protect",
+  "protectThisFileTitle": "Protect this file?",
+  "protectThisFileMessage": "This turns \"{fileName}\" into a MamaSync protected document and removes the original file. You keep editing it normally afterwards.",
+  "@protectThisFileMessage": {
+    "placeholders": {"fileName": {"type": "String"}}
+  },
+  "protect": "Protect",
+  "protectedAs": "Protected as {path}",
+  "@protectedAs": {
+    "placeholders": {"path": {"type": "String"}}
+  },
+  "selectProtectedDocumentToStop": "Select a protected document to stop protecting",
+  "stopProtectingTitle": "Stop protecting this file?",
+  "stopProtectingMessage": "This keeps only the most recent version of \"{fileName}\" and permanently deletes the rest of its history.",
+  "@stopProtectingMessage": {
+    "placeholders": {"fileName": {"type": "String"}}
+  },
+  "stopProtecting": "Stop protecting",
+  "restoredAs": "Restored as {path}",
+  "@restoredAs": {
+    "placeholders": {"path": {"type": "String"}}
+  },
+  "selectProtectedDocument": "Select a protected document",
+  "openedReadOnly": "Opened read-only: {path}",
+  "@openedReadOnly": {
+    "placeholders": {"path": {"type": "String"}}
+  },
+  "recoverThisVersionTitle": "Recover this version?",
+  "recoverThisVersionMessage": "This creates a new version from {date} and makes it the current one. Nothing is deleted.",
+  "@recoverThisVersionMessage": {
+    "placeholders": {"date": {"type": "String"}}
+  },
+  "recover": "Recover",
+  "recoveredAsNewVersion": "Recovered as the new version ({commitId}).",
+  "@recoveredAsNewVersion": {
+    "placeholders": {"commitId": {"type": "String"}}
+  },
+  "backupSettingsSaved": "Backup settings saved for \"{fileName}\"",
+  "@backupSettingsSaved": {
+    "placeholders": {"fileName": {"type": "String"}}
+  },
+  "invalidProtectedDocument": "Please select a .mms protected document.",
+  "errorMessage": "Error: {error}",
+  "@errorMessage": {
+    "placeholders": {"error": {"type": "String"}}
+  },
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "save": "Save",
+  "selectVersion": "Select a version",
+  "noVersionsFound": "No versions found.",
+  "rootVersionTag": "root",
+  "mergeVersionTag": "merge",
+  "automaticallyPruneOldVersions": "Automatically prune old versions",
+  "maxVersionsToday": "Max versions kept from today",
+  "dailyRetentionDays": "Days to keep one version per day",
+  "weeklyRetentionDays": "Days to keep one version per week",
+  "backupRetentionExplanation": "Beyond that, older versions are deleted. The current version is never removed."
+}
+
